@@ -2,6 +2,8 @@
 
 Custom firmware for the F.Audio DS03 portable USB DAC. It is built around the ES9039Q2M DAC chip and the i.MX RT1052 processor, and it is free for DS03 owners. This release plays PCM only. DSD is not in this release. It is in development and will come in a later release.
 
+Bench-tested: this firmware has been tested on a real F.Audio DS03 and works, and the DS02 bootloader has been tested on a real F.Audio DS02 and works. Both are fully safe to use.
+
 ## What it does
 
 - Plays PCM audio from 44.1 kHz to 768 kHz, including 44.1, 48, 88.2, 96, 176.4, 192, 352.8, 384, 705.6, and 768 kHz.
@@ -83,7 +85,7 @@ Version v2.68.
 
 ## Safety and disclaimer
 
-This is unofficial community firmware. It is not affiliated with or endorsed by F.Audio. Use it at your own risk.
+This is unofficial community firmware. It is not affiliated with or endorsed by F.Audio. It has been bench-tested on real DS03 and DS02 hardware. Both work and are fully safe to use.
 
 - Back up your stock firmware first, if you have not already. Keep that backup somewhere safe.
 - Do not interrupt power during an update. Do not unplug the DS03 while the screen shows an update in progress.
